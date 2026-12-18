@@ -38,7 +38,7 @@ Total: **1,655** lines of code across **20** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,700 · **Forks**: 91 · **Open issues**: 35 · **Contributors**: 12
+- **Stars**: 1,701 · **Forks**: 91 · **Open issues**: 35 · **Contributors**: 12
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **1,655** lines of code across **20** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 0 | 1 | 0 | 1 | 0 | 6 |
-| 90d | 2026-09-18 | 1 | 5 | 0 | 1 | 0 | 20 |
-| last180d | 2026-06-20 | 1 | 6 | 0 | 4 | 0 | 27 |
-| 360d | 2025-12-22 | 2 | 10 | 0 | 6 | 0 | 73 |
-| last720d | 2024-12-27 | 2 | 15 | 0 | 11 | 0 | 135 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 1 | 0 | 1 | 0 | 6 |
+| 90d | 2026-09-19 | 1 | 5 | 0 | 1 | 0 | 20 |
+| last180d | 2026-06-21 | 1 | 6 | 0 | 4 | 0 | 27 |
+| 360d | 2025-12-23 | 2 | 10 | 0 | 6 | 0 | 73 |
+| last720d | 2024-12-28 | 2 | 15 | 0 | 11 | 0 | 135 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for AdGuardian-Term lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:02:42Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:17:38Z._
